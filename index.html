@@ -1,10 +1,130 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NACRE — An ocean, held close</title>
+<title>Passion Perfume | NACRE Aquatic Eau de Parfum with Sea Salt &amp; Iris</title>
+<meta name="description" content="Discover NACRE by Passion Perfume, an aquatic eau de parfum of sea salt, white tea, mineral iris and soft sandalwood. Shop bottles, gift and discovery sets.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#061a18">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Passion Perfume">
+<meta property="og:title" content="Passion Perfume | NACRE Aquatic Eau de Parfum with Sea Salt &amp; Iris">
+<meta property="og:description" content="Discover NACRE by Passion Perfume, an aquatic eau de parfum of sea salt, white tea, mineral iris and soft sandalwood. Shop bottles, gift and discovery sets.">
+<meta property="og:image" content="https://i.postimg.cc/zGx6BWxZ/Water-surface-with-gentle-ripples-2K-20261026092419.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- When your site is live, add your real address and remove these comment marks:
+<link rel="canonical" href="https://YOUR-DOMAIN/">
+<meta property="og:url" content="https://YOUR-DOMAIN/">
+-->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Brand",
+   "name": "Passion Perfume"
+  },
+  {
+   "@type": "Product",
+   "name": "Nacre Classic",
+   "description": "Sea salt, pale cedar and a trace of ambergris in a frosted glass bottle.",
+   "image": "https://i.postimg.cc/xdMrvN45/Save-this-follow-for-more.jpg",
+   "category": "Perfume",
+   "brand": {
+    "@type": "Brand",
+    "name": "Passion Perfume"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "145",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "Product",
+   "name": "Nacre Intense",
+   "description": "Deeper mineral notes with warm sandalwood and soft amber.",
+   "image": "https://i.postimg.cc/QNS2J3fX/1f68627e-5f4a-4e90-b996-975f4d56722f.jpg",
+   "category": "Perfume",
+   "brand": {
+    "@type": "Brand",
+    "name": "Passion Perfume"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "165",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "Product",
+   "name": "Nacre Soft",
+   "description": "A lighter, more intimate interpretation of the original.",
+   "image": "https://i.postimg.cc/8cCn07tH/5a5f803b-ae13-486f-8a2c-9e0dafdecf86.jpg",
+   "category": "Perfume",
+   "brand": {
+    "@type": "Brand",
+    "name": "Passion Perfume"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "135",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "Product",
+   "name": "Nacre Night",
+   "description": "Darker, more mysterious aquatic character for evening.",
+   "image": "https://i.postimg.cc/XJj2rZS3/07b70e4f-8a4f-46b2-a120-071f508365f6.jpg",
+   "category": "Perfume",
+   "brand": {
+    "@type": "Brand",
+    "name": "Passion Perfume"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "175",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "Product",
+   "name": "Discovery Set",
+   "description": "Three travel sprays to discover the full range.",
+   "image": "https://i.postimg.cc/QxHygWBC/New-top-brands.jpg",
+   "category": "Perfume",
+   "brand": {
+    "@type": "Brand",
+    "name": "Passion Perfume"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "95",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "Product",
+   "name": "Gift Set",
+   "description": "Full size + travel spray in a mother-of-pearl box.",
+   "image": "https://i.postimg.cc/8CVXVKZz/41d3df8a-8be1-4c5d-844a-bace66841ce6.jpg",
+   "category": "Perfume",
+   "brand": {
+    "@type": "Brand",
+    "name": "Passion Perfume"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "210",
+    "priceCurrency": "USD"
+   }
+  }
+ ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -28,61 +148,48 @@
   .serif { font-family: 'Cormorant Garamond', serif; }
 
   /* ========== HERO ========== */
-  #hero { height: 480vh; position: relative; }
-  #sticky { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+  #hero { height: 450vh; position: relative; }
+  #sticky { position: sticky; top: 0; width: 100vw; height: 100vh; overflow: hidden; }
 
-  .water {
+  #heroVideo {
     position: absolute; inset: 0;
-    background-size: cover; background-position: center;
-    opacity: 0; transition: opacity 1.2s cubic-bezier(0.25, 1, 0.5, 1);
-    will-change: opacity;
-  }
-  .water.active { opacity: 1; }
-
-  .shell-stage {
-    position: absolute; inset: 0;
-    display: flex; align-items: center; justify-content: center;
+    width: 100%; height: 100%;
+    object-fit: cover; object-position: center center;
     pointer-events: none;
   }
-  .shell-img {
-    width: min(78vw, 580px);
-    max-height: 75vh;
-    object-fit: contain;
-    position: absolute;
-    opacity: 0;
-    transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
-    filter: drop-shadow(0 30px 50px rgba(0,15,20,.55));
-    transform: scale(0.96);
-    will-change: opacity, transform;
-  }
-  .shell-img.active { opacity: 1; transform: scale(1); }
-  @media (max-width: 768px) {
-    .shell-img { width: min(94vw, 440px); max-height: 58vh; }
+  .hero-shade {
+    position: absolute; inset: 0; pointer-events: none;
+    background:
+      radial-gradient(ellipse at center, transparent 40%, rgba(4,24,28,.45) 100%),
+      linear-gradient(90deg, rgba(4,24,28,.35), transparent 60%),
+      rgba(4, 24, 28, 0.35);
   }
 
+  /* 100vh - 100svh keeps bottom items above mobile browser toolbars */
   .text-panel {
     position: absolute; z-index: 20;
     left: 6%; top: 50%; transform: translateY(-50%);
-    width: min(400px, 42vw);
+    width: min(400px, 42vw); height: 320px;
+    text-shadow: 0 1px 18px rgba(4,24,28,.65);
   }
   @media (max-width: 768px) {
     .text-panel {
-      left: 5%; right: 5%; width: auto;
-      top: auto; bottom: 7%; transform: none;
+      left: 6%; right: 12%; width: auto; top: auto; transform: none; height: 270px;
+      bottom: 84px;
+      bottom: calc(84px + 100vh - 100svh);
     }
+    .stage-text { bottom: 0; }
   }
 
+  .text-panel .kk { color: rgba(232,245,242,.85); }
+
+  /* opacity and position are set by JS from scroll progress */
   .stage-text {
     position: absolute; width: 100%;
-    opacity: 0; transform: translateY(28px);
-    transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
-    pointer-events: none;
+    opacity: 0; visibility: hidden;
     will-change: opacity, transform;
   }
-  .stage-text.active {
-    opacity: 1; transform: translateY(0);
-    pointer-events: auto;
-  }
+  .stage-text[data-i="0"] { opacity: 1; visibility: visible; }
 
   .kk {
     font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
@@ -109,17 +216,50 @@
   }
   .cta:hover { border-color: #f7e9e4; background: rgba(247,233,228,.12); }
 
-  .dots {
-    position: absolute; right: 1.8rem; top: 50%; transform: translateY(-50%);
-    display: flex; flex-direction: column; gap: 1rem; z-index: 20;
+  /* Scroll progress line (ticks are clickable) */
+  .progress {
+    position: absolute; right: 1.8rem; top: 30%; height: 40%; width: 1px; z-index: 20;
+    background: rgba(255,255,255,.22);
   }
-  @media (max-width: 768px) { .dots { right: 0.9rem; } }
-  .dot {
-    width: 7px; height: 7px; border-radius: 50%;
-    background: rgba(255,255,255,.28); transition: all 0.5s var(--ease);
-    cursor: pointer;
+  #progressFill {
+    position: absolute; inset: 0; background: var(--gold);
+    transform: scaleY(0); transform-origin: top;
   }
-  .dot.active { background: var(--gold); transform: scale(1.55); }
+  .tick {
+    position: absolute; left: 50%; width: 24px; height: 24px;
+    transform: translate(-50%, -50%); cursor: pointer;
+  }
+  .tick::after {
+    content: ''; position: absolute; left: 9.5px; top: 11.5px; width: 5px; height: 1px;
+    background: rgba(255,255,255,.55); transition: all .4s var(--ease);
+  }
+  .tick.active::after { left: 6px; width: 12px; background: var(--gold); }
+  @media (max-width: 768px) { .progress { right: 0.9rem; } }
+
+  .scroll-hint {
+    position: absolute; left: 50%; transform: translateX(-50%); z-index: 20;
+    bottom: 22px; bottom: calc(22px + 100vh - 100svh);
+    display: flex; flex-direction: column; align-items: center; gap: 10px;
+    font-size: 10px; letter-spacing: .28em; text-transform: uppercase; white-space: nowrap;
+    text-shadow: 0 1px 10px rgba(4,24,28,.8);
+    transition: opacity .6s var(--ease); pointer-events: none;
+  }
+  .scroll-hint::after {
+    content: ''; width: 1px; height: 28px;
+    background: linear-gradient(var(--gold), transparent);
+    animation: drip 1.8s ease-in-out infinite;
+  }
+  .scroll-hint.hide { opacity: 0; }
+  @keyframes drip { 50% { transform: translateY(6px); opacity: .4; } }
+
+  /* Fade-up reveals (hidden only when JS is running) */
+  .js .reveal { opacity: 0; transform: translateY(36px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .scroll-hint::after { animation: none; }
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+  }
 
   /* ========== HEADER ========== */
   .nav {
@@ -131,7 +271,7 @@
     backdrop-filter: blur(16px);
     border: 1px solid rgba(255,255,255,0.08);
     border-radius: 100px;
-    z-index: 60;
+    z-index: 35;
     transition: all 0.4s var(--ease);
   }
   .nav.scrolled {
@@ -140,7 +280,22 @@
   }
   .nav a { font-size: 13px; opacity: 0.7; transition: opacity 0.3s; }
   .nav a:hover, .nav a.active { opacity: 1; }
-  .nav .logo { font-family: 'Cormorant Garamond', serif; font-size: 20px; letter-spacing: 0.12em; opacity: 1; }
+  .nav .logo {
+    display: flex; flex-direction: column; align-items: center; opacity: 1;
+    text-transform: uppercase; line-height: 1;
+  }
+  .logo-top {
+    font-family: 'Cormorant Garamond', serif; font-size: 23px; font-weight: 500;
+    letter-spacing: 0.2em; margin-right: -0.2em;
+    background: linear-gradient(105deg, #fff6df 15%, #e7c878 50%, #fff1cc 85%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .logo-sub {
+    display: flex; align-items: center; gap: 6px; align-self: stretch; margin-top: 3px;
+    font-size: 8px; font-weight: 400; letter-spacing: 0.42em; color: #e8f5f2;
+  }
+  .logo-sub span { margin-right: -0.42em; }
+  .logo-sub::before, .logo-sub::after { content: ''; flex: 1; height: 1px; background: rgba(231,200,120,.65); }
 
   /* ========== PRODUCTS SECTION ========== */
   #products {
@@ -329,7 +484,10 @@
 
 <!-- ========== NAV ========== -->
 <header class="nav" id="nav">
-  <a href="#" class="logo">NACRE</a>
+  <a href="#" class="logo" aria-label="Passion Perfume home">
+    <span class="logo-top">Passion</span>
+    <span class="logo-sub"><span>Perfume</span></span>
+  </a>
   <nav class="hidden md:flex gap-10">
     <a href="#hero" class="active">Home</a>
     <a href="#products">Products</a>
@@ -352,22 +510,13 @@
 <!-- ========== HERO ========== -->
 <section id="hero">
   <div id="sticky">
-    <div class="water active" style="background-image:url('https://i.postimg.cc/zGx6BWxZ/Water-surface-with-gentle-ripples-2K-20261026092419.jpg')"></div>
-    <div class="water" style="background-image:url('https://i.postimg.cc/KjtCvHHL/Sunlight-filtering-through-ocean-20261026092513.jpg')"></div>
-    <div class="water" style="background-image:url('https://i.postimg.cc/hGjFbMXv/Sunlight-highlights-rippling-dar-2K-20261026092411.jpg')"></div>
-    <div class="water" style="background-image:url('https://i.postimg.cc/PrWktCGG/Water-surface-with-gentle-ripples-2K-20261026092338.jpg')"></div>
-    <div class="water" style="background-image:url('https://i.postimg.cc/mkMW1Dt4/Sunlight-filtering-through-ocean-2K-20261026091526.jpg')"></div>
-
-    <div class="shell-stage">
-      <img class="shell-img active" src="https://i.postimg.cc/RVzRzFQn/1000115619.png" alt="NACRE Fragrance 1">
-      <img class="shell-img" src="https://i.postimg.cc/dV5md9M8/1000115620.png" alt="NACRE Fragrance 2">
-      <img class="shell-img" src="https://i.postimg.cc/mrqYp2gx/1000115624.png" alt="NACRE Fragrance 3">
-      <img class="shell-img" src="https://i.postimg.cc/1tqpkh8w/1000115626.png" alt="NACRE Fragrance 4">
-      <img class="shell-img" src="https://i.postimg.cc/J0Cbm6XY/1000115623.png" alt="NACRE Fragrance 5">
-    </div>
+    <video id="heroVideo" src="./hero-reveal-small.mp4" poster="https://i.postimg.cc/zGx6BWxZ/Water-surface-with-gentle-ripples-2K-20261026092419.jpg"
+           muted playsinline preload="auto" disablepictureinpicture
+           aria-label="NACRE perfume reveal"></video>
+    <div class="hero-shade"></div>
 
     <div class="text-panel">
-      <div class="stage-text active" data-i="0">
+      <div class="stage-text" data-i="0">
         <p class="kk">The object</p>
         <h1 class="ht">An ocean, held <i>close.</i></h1>
         <p class="pp">An aquatic eau de parfum of sea salt, iris and soft sandalwood.</p>
@@ -391,41 +540,58 @@
       </div>
     </div>
 
-    <div class="dots">
-      <div class="dot active" data-step="0"></div>
-      <div class="dot" data-step="1"></div>
-      <div class="dot" data-step="2"></div>
-      <div class="dot" data-step="3"></div>
-      <div class="dot" data-step="4"></div>
+    <div class="progress">
+      <div id="progressFill"></div>
+      <div class="tick active" style="top:0" data-p="0"></div>
+      <div class="tick" style="top:33.3%" data-p="0.365"></div>
+      <div class="tick" style="top:66.6%" data-p="0.63"></div>
+      <div class="tick" style="top:100%" data-p="0.92"></div>
     </div>
+    <div class="scroll-hint" id="scrollHint">Scroll to reveal</div>
   </div>
 </section>
 
 <!-- ========== PRODUCTS ========== -->
 <section id="products">
-  <div class="products-header">
+  <div class="products-header reveal">
     <p class="kk mb-3">The collection</p>
     <h2>Best Selling Products Of The <strong>Collection</strong></h2>
   </div>
 
-  <div class="product-scroll" id="productScroll">
+  <div class="product-scroll reveal" id="productScroll">
     <!-- cards injected by JS -->
   </div>
 </section>
 
 <!-- Story -->
 <section id="story" class="max-w-3xl mx-auto px-5 py-28 text-center">
-  <h2 class="serif text-3xl md:text-5xl font-light tracking-widest leading-snug">
+  <h2 class="reveal serif text-3xl md:text-5xl font-light tracking-widest leading-snug">
     Made where the tide turns slowly.
   </h2>
-  <p class="mt-8 leading-loose text-teal-50/70">
+  <p class="reveal mt-8 leading-loose text-teal-50/70">
     Nacre is the iridescent lining of a shell, the part that holds the light. We built this fragrance the same way: a quiet structure of salt and wood, lined with something soft.
+  </p>
+</section>
+
+<!-- About (SEO copy) -->
+<section id="about" class="reveal max-w-3xl mx-auto px-6 py-20 border-t border-white/10">
+  <h2 class="serif text-2xl md:text-4xl font-light text-[#f7e9e4] text-center">NACRE: an aquatic eau de parfum by Passion Perfume</h2>
+  <p class="mt-6 text-sm leading-loose text-teal-50/70">
+    NACRE is an ocean-inspired fragrance for people who like fresh, clean scents with a soft finish. It opens with sea salt and white tea, settles into a mineral iris heart, and rests on a base of soft sandalwood.
+  </p>
+  <h3 class="serif text-xl mt-8 text-[#f7e9e4]">Which NACRE perfume should you choose?</h3>
+  <p class="mt-3 text-sm leading-loose text-teal-50/70">
+    Choose Nacre Classic for sea salt, pale cedar and a trace of ambergris. Nacre Intense is deeper, with warm sandalwood and soft amber. Nacre Soft is a lighter, more intimate take, and Nacre Night is a darker aquatic perfume for evening.
+  </p>
+  <h3 class="serif text-xl mt-8 text-[#f7e9e4]">Perfume gift sets and discovery sets</h3>
+  <p class="mt-3 text-sm leading-loose text-teal-50/70">
+    New to the range? The Discovery Set holds three 10 ml travel sprays. For gifting, the Gift Set pairs a full-size bottle with a travel spray in a mother-of-pearl box.
   </p>
 </section>
 
 <!-- Contact Us -->
 <section id="contact" class="max-w-4xl mx-auto px-6 py-24 border-t border-white/10">
-  <div class="text-center mb-12">
+  <div class="reveal text-center mb-12">
     <p class="kk mb-2">Get in touch</p>
     <h2 class="serif text-3xl md:text-5xl font-light tracking-wide text-[#f7e9e4]">Contact Us</h2>
     <p class="mt-4 text-sm text-teal-100/70">Reach our atelier directly or send us a message below.</p>
@@ -434,7 +600,7 @@
     </a>
   </div>
 
-  <form id="contactForm" class="max-w-xl mx-auto bg-[#0a2422]/60 backdrop-blur-md p-8 rounded-2xl border border-white/10 space-y-5">
+  <form id="contactForm" class="reveal max-w-xl mx-auto bg-[#0a2422]/60 backdrop-blur-md p-8 rounded-2xl border border-white/10 space-y-5">
     <div>
       <label class="block text-xs uppercase tracking-widest text-white/60 mb-2">Your Name</label>
       <input type="text" required class="w-full bg-black/20 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[var(--gold)] transition" placeholder="John Doe">
@@ -454,15 +620,14 @@
 </section>
 
 <footer class="text-center text-xs text-white/30 py-16 tracking-widest border-t border-white/5">
-  © NACRE Parfums
+  © Passion Perfume
 </footer>
 
 <!-- ========== DETAIL VIEW ========== -->
 <div id="detail-view">
   <div class="detail-panel">
-    <div class="detail-img">
-      <img id="d-img" src="" alt="">
-    </div>
+    <div class="detail-img" id="d-media">
+          </div>
     <div class="detail-info">
       <div class="back" id="closeDetail">← Back</div>
       <h2 id="d-name"></h2>
@@ -513,73 +678,99 @@
     }, 3500);
   }
 
-  // ========== HERO SCROLL ENGINE (LERP & RequestAnimationFrame for buttery smoothness) ==========
+  // ========== HERO SCROLL-SCRUBBED VIDEO ==========
   const hero = document.getElementById('hero');
-  const shells = [...document.querySelectorAll('.shell-img')];
-  const waters = [...document.querySelectorAll('.water')];
+  const video = document.getElementById('heroVideo');
   const texts = [...document.querySelectorAll('.stage-text')];
-  const dots = [...document.querySelectorAll('.dot')];
+  const ticks = [...document.querySelectorAll('.tick')];
+  const progressFill = document.getElementById('progressFill');
+  const scrollHint = document.getElementById('scrollHint');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  let currentShell = -1, currentText = -1, currentWater = -1;
-  let targetProgress = 0;
-  let currentProgress = 0;
+  // [start, end] of each text block, as a share of hero scroll
+  const STAGES = [[0, 0.22], [0.25, 0.48], [0.52, 0.74], [0.78, 1]];
+  const FADE = 0.05;
+  const LERP = 0.1;        // lower = smoother, higher = snappier
+  const MAX_SPEED = 0.9;   // most of the video it may cover per second
 
-  // LERP interpolation constant (higher = faster response, lower = smoother ease)
-  const LERP_FACTOR = 0.1;
+  const clamp = v => Math.max(0, Math.min(1, v));
+  let target = 0, current = 0, lastTime = 0;
 
-  function calculateTargetProgress() {
+  function readScroll() {
     const rect = hero.getBoundingClientRect();
-    const total = rect.height - window.innerHeight;
-    if (total > 0) {
-      targetProgress = Math.max(0, Math.min(1, -rect.top / total));
-    }
+    const total = hero.offsetHeight - document.getElementById('sticky').offsetHeight;
+    target = total > 0 ? clamp(-rect.top / total) : 0;
+    scrollHint.classList.toggle('hide', window.scrollY > 10);
   }
 
-  function renderHero() {
-    // Smooth transition from current to target scroll position
-    currentProgress += (targetProgress - currentProgress) * LERP_FACTOR;
-
-    // Use current smooth progress to set visual stages
-    const shellIndex = Math.min(4, Math.floor(currentProgress * 5));
-    if (shellIndex !== currentShell) {
-      currentShell = shellIndex;
-      shells.forEach((img, i) => img.classList.toggle('active', i === shellIndex));
-      dots.forEach((d, i) => d.classList.toggle('active', i === shellIndex));
-    }
-
-    const waterIndex = Math.min(4, Math.floor(currentProgress * 5));
-    if (waterIndex !== currentWater) {
-      currentWater = waterIndex;
-      waters.forEach((w, i) => w.classList.toggle('active', i === waterIndex));
-    }
-
-    const textIndex = Math.min(3, Math.floor(currentProgress * 4));
-    if (textIndex !== currentText) {
-      currentText = textIndex;
-      texts.forEach((t, i) => t.classList.toggle('active', i === textIndex));
-    }
-
-    // Continuously run animation loop for ultra-smooth responsiveness
-    requestAnimationFrame(renderHero);
+  function paint(p) {
+    texts.forEach((el, i) => {
+      const [a, b] = STAGES[i];
+      const fadeIn = a === 0 ? 1 : clamp((p - a) / FADE);
+      const fadeOut = b === 1 ? 1 : clamp((b - p) / FADE);
+      const o = Math.min(fadeIn, fadeOut);
+      const y = reduceMotion ? 0 : (fadeIn < 1 ? (1 - fadeIn) * 28 : (fadeOut - 1) * 28);
+      el.style.opacity = o;
+      el.style.transform = `translateY(${y}px)`;
+      el.style.visibility = o > 0.01 ? 'visible' : 'hidden';
+    });
+    progressFill.style.transform = `scaleY(${p})`;
+    const active = p < 0.235 ? 0 : p < 0.50 ? 1 : p < 0.76 ? 2 : 3;
+    ticks.forEach((t, i) => t.classList.toggle('active', i === active));
   }
 
-  window.addEventListener('scroll', calculateTargetProgress, { passive: true });
-  window.addEventListener('resize', calculateTargetProgress, { passive: true });
-  
-  // Initial frame trigger
-  calculateTargetProgress();
-  currentProgress = targetProgress; // sync initial state
-  requestAnimationFrame(renderHero);
+  function scrub(p) {
+    // wait for the previous seek to finish, otherwise phones freeze
+    if (!video.duration || video.seeking) return;
+    const t = p * (video.duration - 0.05);
+    if (Math.abs(video.currentTime - t) > 1 / 60) video.currentTime = t;
+  }
 
-  // Dot Click Navigation in Hero
-  dots.forEach(dot => {
-    dot.addEventListener('click', () => {
-      const step = parseInt(dot.dataset.step);
-      const total = hero.getBoundingClientRect().height - window.innerHeight;
-      const targetY = hero.offsetTop + (step / 4.5) * total;
-      window.scrollTo({ top: targetY, behavior: 'smooth' });
+  function tickFrame(now) {
+    const dt = Math.min((now - (lastTime || now)) / 1000, 0.05);
+    lastTime = now;
+    let step = (target - current) * (1 - Math.pow(1 - LERP, dt * 60));
+    step = Math.max(-MAX_SPEED * dt, Math.min(MAX_SPEED * dt, step));
+    current = reduceMotion || Math.abs(target - current) < 0.0005 ? target : current + step;
+    paint(current);
+    scrub(current);
+    requestAnimationFrame(tickFrame);
+  }
+
+  // Mobile unlock: play then pause once, on the first interaction
+  const UNLOCK_EVENTS = ['touchstart', 'pointerdown', 'scroll'];
+  let unlocking = false;
+  function unlockVideo() {
+    if (unlocking) return;
+    unlocking = true;
+    Promise.resolve(video.play()).then(() => {
+      video.pause();
+      // listeners go only after success (iOS can refuse play() on a bare scroll)
+      UNLOCK_EVENTS.forEach(e => window.removeEventListener(e, unlockVideo));
+    }).catch(() => { unlocking = false; });
+  }
+  UNLOCK_EVENTS.forEach(e => window.addEventListener(e, unlockVideo, { passive: true }));
+
+  window.addEventListener('scroll', readScroll, { passive: true });
+  window.addEventListener('resize', readScroll, { passive: true });
+  readScroll();
+  current = target;
+  requestAnimationFrame(tickFrame);
+
+  ticks.forEach(tick => {
+    tick.addEventListener('click', () => {
+      const total = hero.offsetHeight - document.getElementById('sticky').offsetHeight;
+      window.scrollTo({ top: hero.offsetTop + Number(tick.dataset.p) * total, behavior: 'smooth' });
     });
   });
+
+  // Fade-up reveals
+  const revealer = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add('in'); revealer.unobserve(en.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => revealer.observe(el));
 
   // Nav scroll effect & Link Highlighting
   const nav = document.getElementById('nav');
@@ -657,7 +848,7 @@
   scrollEl.innerHTML = products.map(p => `
     <div class="p-card" data-id="${p.id}">
       <div class="photo">
-        <img src="${p.imageUrl}" alt="${p.name}" loading="lazy" draggable="false">
+        <img src="${p.imageUrl}" alt="${p.name} perfume by Passion Perfume" loading="lazy" draggable="false">
       </div>
       <div class="name">${p.name}</div>
       <div class="price">$${p.price}</div>
@@ -678,7 +869,10 @@
   });
 
   function openDetail(p) {
-    document.getElementById('d-img').src = p.imageUrl;
+    const dImg = new Image();
+    dImg.src = p.imageUrl;
+    dImg.alt = p.name;
+    document.getElementById('d-media').replaceChildren(dImg);
     document.getElementById('d-name').textContent = p.name;
     document.getElementById('d-price').textContent = `$${p.price}.00`;
     document.getElementById('d-desc').textContent = p.desc;
@@ -760,7 +954,7 @@
 
     cartItems.innerHTML = cart.map(item => `
       <div class="flex gap-4 py-5 border-b border-white/10">
-        <img src="${item.imageUrl}" class="w-16 h-20 object-contain bg-black/20 rounded-lg">
+        <img src="${item.imageUrl}" alt="${item.name}" class="w-16 h-20 object-contain bg-black/20 rounded-lg">
         <div class="flex-1">
           <p class="font-medium">${item.name}</p>
           <p class="text-xs text-white/50 mt-1">${item.size}</p>
@@ -803,4 +997,3 @@
 </script>
 </body>
 </html>
-```
